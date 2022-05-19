@@ -37,7 +37,7 @@ A projekt és más szerializáló projektek az alábbi erőforrás mutatókat pr
 *  Pinto - 1236 kB
 
 ## Konklúzió
-A pintó sok erőforrást használ, cserébe jól tömörít \
+A pintó sok erőforrást használ, cserébe jól tömörít. 
 Stresszelhetőségét vizsgálva közepesen teljesített.
 
 ## Használhatóság
