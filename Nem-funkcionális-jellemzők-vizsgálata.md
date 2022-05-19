@@ -42,3 +42,7 @@ Stresszelhetőségét vizsgálva közepesen teljesített.
 
 ## Használhatóság
 Az exploratory testing során kiderült hogy a projekt nehezen használható, önmagában nehezen működik, más szerializáló projektekhez képest macerás a használata.
+
+## Biztonság
+A Pinto biztonsági szempontból nem jól teljesít. A
+ körkörös dependenciák nem kezelése és a komplexebb inputokon történő elszállás miatt.
