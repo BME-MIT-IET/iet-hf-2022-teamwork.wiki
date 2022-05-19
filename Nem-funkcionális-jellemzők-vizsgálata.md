@@ -6,7 +6,7 @@ A projekt és más szerializáló projektek az alábbi erőforrás mutatókat pr
 ### 20 minta esetén
 
 | Projekt | CPU Sample | Memória (byte) | Time (ms) |
-|---|---|---|---|---|
+|---|---|---|---|
 | Pinto | 15 sample | 159119880 | 722  |
 | GSON | 1 sample  |  4194304 | 96  |
 | Jackson (XML) | 1 sample | 28168032  | 446  |
@@ -15,7 +15,7 @@ A projekt és más szerializáló projektek az alábbi erőforrás mutatókat pr
 ### 250 minta esetén
 
 | Projekt | CPU Sample | Memória (byte) | Time (ms) |
-|---|---|---|---|---|
+|---|---|---|---|
 | Pinto | 2845 sample | 31926392728 | 17749 |
 | GSON | 25 sample | 68965320 | 96 |
 | Jackson (XML) | 21 sample | 198901632 | 32998 |
@@ -24,7 +24,7 @@ A projekt és más szerializáló projektek az alábbi erőforrás mutatókat pr
 ### 500 minta esetén
 
 | Projekt | CPU Sample | Memória (byte) | Time (ms) |
-|---|---|---|---|---|
+|---|---|---|---|
 | Pinto | did not complete |
 | GSON | 28 sample | 4194304 | 96 |
 | Jackson (XML) | out of memory |
