@@ -30,7 +30,7 @@ A projekt és más szerializáló projektek az alábbi erőforrás mutatókat pr
 | Jackson (XML) | out of memory |
 | Java Serialization | 1 sample | 2623488 | 92 |
 
-###File size:
+### File size:
 *  Gson - 17749 kB
 *  Jackson - 32998 kB
 *  JDK - 76 kB
